@@ -1,7 +1,13 @@
-Welcome! This guide assumes that you have your own [device emulation](https://www.waldo.com/blog/run-a-react-native-app) environment set up, and you want to test the project on your machine.
+Welcome! This guide assumes that you have your own [device emulation](https://www.waldo.com/blog/run-a-react-native-app) environment set up, and you want to test the project on your machine. You also need a version of the [Node Package Manager](https://nodejs.org/en/download).
 
 # Project Installation / Set-up
+In the directory of your choice:
 
+`git clone https://github.com/abbi-gehl/MusiSyncCapstone.git`
+
+`cd MusiSyncCapstone`
+
+`npm install --save`
 
 # Emulator Setup
 ## Android
